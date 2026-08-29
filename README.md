@@ -4,7 +4,9 @@
 
 I build interfaces with **intent, character, and thoughtful interaction**.
 
-Currently exploring the space where visual design, interaction design, and frontend engineering meet.
+I use AI as part of my development workflow to move faster, explore ideas, and reduce repetitive work while keeping the design decisions and final implementation intentional.
+
+Currently exploring the space where visual design, interaction design, frontend engineering, and AI-assisted workflows meet.
 
 ---
 
@@ -38,6 +40,24 @@ A low-lit, editorial-style gallery experience inspired by ancient Greek museums 
 - Responsive interfaces
 - Accessibility
 - Clean frontend architecture
+- Efficient AI-assisted workflows
+
+---
+
+## AI-Assisted Workflow
+
+AI is part of my toolkit, not a replacement for design or engineering judgment.
+
+I use it to:
+
+- Explore and iterate on ideas faster
+- Handle repetitive implementation work
+- Prototype UI concepts
+- Debug and investigate problems
+- Refactor and improve code
+- Accelerate research and documentation
+
+The goal is simple: **spend less time on mechanical work and more time making better interfaces.**
 
 ---
 
@@ -51,9 +71,4 @@ This profile will gradually become a collection of work exploring different side
 
 ## Stack
 
-`React` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Vite` · `Git`
-
----
-
-> Building interfaces that don't just work.
-> They have a reason to exist.
+`React` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Vite` · `Git` · `AI-assisted development`
