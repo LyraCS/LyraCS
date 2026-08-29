@@ -10,28 +10,6 @@ Currently exploring the space where visual design, interaction design, frontend 
 
 ---
 
-## Selected Work
-
-### ATLAS
-
-**Intent-first travel discovery**
-
-A travel discovery experience built around the idea that finding a destination should start with **how you want to feel**, not just where you want to go.
-
-**React · TypeScript · Tailwind CSS**
-
----
-
-### ATHENAEUM
-
-**A digital archive of the ancient world**
-
-A low-lit, editorial-style gallery experience inspired by ancient Greek museums and archives. Designed to make historical content feel immersive rather than purely informational.
-
-**React · JavaScript · Tailwind CSS**
-
----
-
 ## What I Care About
 
 - Visual hierarchy
