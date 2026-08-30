@@ -32,6 +32,8 @@ More interfaces, experiments, and frontend projects.
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
 ![VS Code](https://img.shields.io/badge/VS_Code-1A1A2E?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 ![AI--Assisted Dev](https://img.shields.io/badge/AI--Assisted_Dev-0D1117?style=for-the-badge&logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-1A1A2E?style=for-the-badge&logo=claude&logoColor=D97757)
+![OpenCode](https://img.shields.io/badge/OpenCode-0D1117?style=for-the-badge&logo=opencode&logoColor=white)
 
 ### Let's Connect
 
