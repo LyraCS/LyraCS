@@ -1,6 +1,6 @@
 # Hi! I'm Lyra. 👋
 
-### Frontend Designer & Developer
+### Frontend Developer
 
 I build interfaces with **intent, character, and thoughtful interaction**.
 I use AI to **explore, prototype, build, and iterate faster**, while keeping the creative and engineering decisions my own.
