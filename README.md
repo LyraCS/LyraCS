@@ -28,15 +28,6 @@ Currently serving as a **Lab Assistant & Lead Assistant** at the Informatics Lab
 
 ---
 
-### Selected Projects
-
-- **[applied](https://github.com/LyraCS/applied)** — Fullstack job application tracker built with React/Vite, Express, Prisma, and Neon Postgres, featuring auth, Kanban board, stats, tests, and CI.
-- **[hercules.app](https://github.com/LyraCS/hercules.app)** — Mobile-first, offline-first gym tracking PWA built with TypeScript for workout logging and progress tracking.
-- **[skripsi](https://github.com/LyraCS/skripsi)** — RAG-based academic assistant chatbot (*Asisten Skripsi Informatika*) built with Python, Streamlit, LangChain, ChromaDB, and Groq.
-- **[Paper-Trail](https://github.com/LyraCS/Paper-Trail)** — Personal job application ledger with Kanban board and editable sheets built with React and Supabase.
-
----
-
 ### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gemilangromadhonaputra/)
