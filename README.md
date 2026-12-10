@@ -2,9 +2,9 @@
 
 ### Web Developer · Database & Fullstack Enthusiast
 
-Informatics graduate from **Universitas Gunadarma** (GPA 3.68, Cum Laude) and **BNSP-certified Associate Data Engineer**. I build clean, practical web applications with a strong focus on relational database design, maintainable code, and thoughtful user interfaces.
+Informatics graduate and **BNSP-certified Associate Data Engineer**. I build clean, practical web applications with a strong focus on relational database design, maintainable code, and thoughtful user interfaces.
 
-Currently serving as a **Lab Assistant & Lead Assistant** at the Informatics Laboratory of Universitas Gunadarma — teaching and coordinating **Sistem Multimedia** (PHP, XAMPP, HTML/CSS, JavaScript) and **Sistem Basis Data** (SQL, MySQL, relational modeling).
+Currently serving as a **Lab Assistant & Lead Assistant** at the Informatics Laboratory of Universitas Gunadarma — teaching and coordinating **Multimedia Systems** (PHP, XAMPP, HTML/CSS, JavaScript) and **Database Systems** (SQL, MySQL, relational modeling).
 
 ---
 
@@ -12,7 +12,6 @@ Currently serving as a **Lab Assistant & Lead Assistant** at the Informatics Lab
 
 **Web & Frontend**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -24,7 +23,6 @@ Currently serving as a **Lab Assistant & Lead Assistant** at the Informatics Lab
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
 
